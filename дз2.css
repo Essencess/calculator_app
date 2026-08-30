@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+.blue {
+    color: blue;
+}
+
+.purple {
+    color: purple;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.size-small {
+    font-size: 12px;
+}
+
+.size-medium {
+    font-size: 18px;
+}
+
+.size-large {
+    font-size: 24px;
+}
+
+.size-xlarge {
+    font-size: 32px;
+}
