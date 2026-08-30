@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.large-header {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.medium-header {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.small-header {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.bold-italic {
+    font-weight: bold;
+    font-style: italic;
+}
